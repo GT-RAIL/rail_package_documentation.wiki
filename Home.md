@@ -7,3 +7,10 @@ To get started, select a use case below:
 * [[manipulation]]
 * [[navigation]]
 * [[person detection]]
+
+We also maintain a few sets of robot-specific packages aimed at enabling platforms for use with ROS (i.e. drivers and controllers, robot descriptions, and moveit configurations):
+* [[fetch]]
+* [[nimbus]]
+* [[prentice]]
+* [[rovio]]
+* [[sawyer]]
