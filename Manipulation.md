@@ -1,6 +1,7 @@
 TODO (Dave):
 
 List of Packages:
+* rail_manipulation_msgs (generalized)
 * rail_segmentation (generalized)
 * hlpr_perception (generalized)
 * rail_object_detector (generalized)
@@ -16,3 +17,6 @@ Pre-requisites:
 
 Flowchart:
 * general object manipulation (open- or closed-world, for pick-and-place objects or cabinet/drawer manipulation)
+
+Extending/modifying the pipeline:
+* using rail_manipulation_msgs
