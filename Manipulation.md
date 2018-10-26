@@ -1,5 +1,7 @@
 TODO (Dave):
 
+![sample manipulation pipeline](https://www.lucidchart.com/publicSegments/view/ed0b31fb-5bc9-46a4-ae6d-f8258936f9c4/image.png)
+
 List of Packages:
 * rail_manipulation_msgs (generalized)
 * rail_segmentation (generalized)
