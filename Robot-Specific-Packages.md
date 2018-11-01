@@ -18,6 +18,9 @@ The following is a list of packages for using various robot platforms with ROS. 
 * **ROS wrapper** [rovio metapackage](https://github.com/GT-RAIL/rovio)
 
 ## sawyer
-* **robot description:**
-* **MoveIt! config:**
-* **controllers/drivers:**
+* **robot description:** [sawyer_robot](https://github.com/GT-RAIL/sawyer_robot) (our fork),
+ [sawyer_robot](https://github.com/RethinkRobotics/sawyer_robot)
+* **MoveIt! config:** [sawyer_moveit](https://github.com/GT-RAIL/sawyer_moveit) (our fork), [sawyer_moveit](https://github.com/RethinkRobotics/sawyer_moveit)
+* **controllers/drivers:** [intera_sdk](https://github.com/GT-RAIL/intera_sdk) (our fork), [intera_sdk](https://github.com/RethinkRobotics/intera_sdk), [intera_common](https://github.com/GT-RAIL/intera_common) (our fork), [intera_common](https://github.com/RethinkRobotics/intera_common)
+* **robot simulation:** [sawyer_simulator](https://github.com/GT-RAIL/sawyer_simulator) (our fork),
+ [sawyer_simulator](https://github.com/RethinkRobotics/sawyer_simulator)
