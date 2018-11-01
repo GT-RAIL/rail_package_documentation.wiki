@@ -18,6 +18,7 @@ The following is a list of packages for using various robot platforms with ROS. 
 * **ROS wrapper** [rovio metapackage](https://github.com/GT-RAIL/rovio)
 
 ## sawyer
+(**Note:** Sawyer firmware is currently on version 5.2.0. Checkout the last commit for 5.2.0 for all the following repositories)
 * **robot description:** [sawyer_robot](https://github.com/GT-RAIL/sawyer_robot) (our fork),
  [sawyer_robot](https://github.com/RethinkRobotics/sawyer_robot)
 * **MoveIt! config:** [sawyer_moveit](https://github.com/GT-RAIL/sawyer_moveit) (our fork), [sawyer_moveit](https://github.com/RethinkRobotics/sawyer_moveit)
