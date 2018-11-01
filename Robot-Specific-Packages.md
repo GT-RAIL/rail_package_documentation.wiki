@@ -10,8 +10,8 @@ The following is a list of packages for using various robot platforms with ROS. 
 * **controllers/drivers:** [kinova-ros](https://github.com/GT-RAIL/kinova-ros) (our fork), [robotiq_85_gripper](https://github.com/GT-RAIL/robotiq_85_gripper) (our fork), [robotiq_85_gripper_actions](https://github.com/GT-RAIL/robotiq_85_gripper_actions)
 
 ## prentice
-* **robot description:** 
-* **MoveIt! config:** 
+* **robot description:** [vector_v1#prentice_master](https://github.com/waypointrobotics/vector_v1/tree/prentice_master)
+* **MoveIt! config:** [vector_v1#prentice_master](https://github.com/waypointrobotics/vector_v1/tree/prentice_master)
 * **controllers/wrappers:** [kinova-ros](https://github.com/GT-RAIL/kinova-ros) (our fork), [robotiq_85_gripper](https://github.com/GT-RAIL/robotiq_85_gripper) (our fork), [robotiq_85_gripper_actions](https://github.com/GT-RAIL/robotiq_85_gripper_actions)
 
 ## rovio
