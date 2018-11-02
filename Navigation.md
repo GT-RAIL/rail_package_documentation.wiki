@@ -8,3 +8,5 @@ List of packages:
 
 Pipeline:
 * example nav pipeline (maps, planners -> fetch_ros)
+  - https://github.com/waypointrobotics/vector_v1/wiki/Navigation
+  - https://github.com/GT-RAIL/fetch_demos or http://docs.fetchrobotics.com/navigation.html
