@@ -6,7 +6,7 @@ To get started, select a use case below:
 * [[human-in-the-loop systems]]
 * [[manipulation]]
 * [[navigation]]
-* [[person detection]]
+* [[people detection]]
 
 We also maintain a few sets of robot-specific packages aimed at enabling platforms for use with ROS (i.e. drivers and controllers, robot descriptions, and moveit configurations):
 * [fetch](robot-specific-packages#fetch)
