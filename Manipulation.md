@@ -20,7 +20,7 @@ See the individual documentation for each package at the following links.
 * [rail_object_detection](https://github.com/GT-RAIL/rail_object_detection) (generalized)
 * [fetch_grasp_suggestion](https://github.com/fetchrobotics/fetch_grasp_suggestion) (generalized for 2-finger grippers)
 * [rail_grasp_calculation](https://github.com/GT-RAIL/rail_grasp_calculation) (generalized for 2-finger grippers)
-* [rail_agile_grasp](https://github.com/GT-RAIL/rail_agile) (generalized for 2-finger grippers)
+* [rail_agile](https://github.com/GT-RAIL/rail_agile) (generalized for 2-finger grippers)
 * moveit packages (robot-specific) - see [[robot specific packages]] for details
 * robot control packages (robot-specific) - see [[robot specific packages]] for details
 
