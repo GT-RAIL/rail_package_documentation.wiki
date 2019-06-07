@@ -1,6 +1,7 @@
 TODO:
 
 list of packages:
+* [rail_sound_interface](https://github.com/GT-RAIL/rail_sound_interface) (generalized)
 * remote_manipulation_markers (generalized)
 * hlpr_speech and speech generation packages (generalized?)
 * kinesthetic teaching (hlpr-specific)
